@@ -1,0 +1,13 @@
+    [Unit]
+Description=videokiosk
+
+[Service]
+User=pi
+#Environment="DISPLAY=:0"
+ExecStart=/home/pi/Kiosk/kio.sh
+WorkingDirectory=/home/pi/Kiosk
+Restart=always
+
+[Install]
+#WantedBy=multi-user.target
+WantedBy=graphical.target

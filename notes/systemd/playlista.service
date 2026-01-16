@@ -1,0 +1,21 @@
+##
+# Run playlist A
+# Make sure no play lists are running
+# Start Play list A
+# 
+[Unit]
+Description=Start playlist A
+#After=multi-user.target
+
+[Service]
+Type=simple
+#PidFile=
+ExecStart=/home/pi/Kiosk/kio.sh
+#ExecReload=
+#ExecStop=
+#TimeoutStopSec=5
+#KillMode=mixed
+
+[Install]
+WantedBy=multi-user.target
+

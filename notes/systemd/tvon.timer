@@ -1,0 +1,10 @@
+[Unit]
+Description=A timer that turns off the tv at a specific time
+
+[Timer]
+
+# Every Day at 1am	*-*-* 01:00:00
+OnCalendar=*-*-* 12:47:00
+
+[Install]
+WantedBy=timers.target

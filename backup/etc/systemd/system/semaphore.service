@@ -1,0 +1,11 @@
+[Unit]
+Description=Call shutdown.sh 
+
+[Service]
+Type=oneshot
+ExecStart="/usr/local/bin/semaphore.sh"
+
+[Install]
+WantedBy=multi-user.target
+
+

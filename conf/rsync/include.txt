@@ -1,0 +1,7 @@
+/home/pi/www/scriptureearth.org/
+/home/pi/www/Shared/
+/home/pi/www/db/
+/home/pi/www/content/sab.html
+/home/pi/www/5fish/
+
+

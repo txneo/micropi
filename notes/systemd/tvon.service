@@ -1,0 +1,8 @@
+[Unit]
+Description=oneshot service that turns off tv and stops kio.sh
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/tvonh.sh
+[Install]
+WantedBy=multi-user.target

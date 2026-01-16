@@ -1,0 +1,154 @@
+For BB on Rasp Pi Zero W
+From RAW Paspbian Stretch (Buster)
+
+USB Network Connection
+https://blog.gbaman.info/?p=791
+add to the bottom of the /boot/config.txt file dtoverlay=dwc2 on a new line, then save the file.
+/boot/cmdline.txt. Insert modules-load=dwc2,g_ether after rootwait. 
+make emptyfile /boot/ssh - to trigger ssh installation
+
+Reboot	
+
+Simultaneous AP & WiFi conncetion
+https://www.raspberrypi.org/forums/viewtopic.php?t=196263
+https://gist.github.com/ysr23/c4a9d7185ed5c6d7ccfa31deead44070
+
+Files used in network device setup:
+/usr/local/bin/hostapdstart
+
+#
+~$ sudo systemctl unmask hostapd.service
+~$ sudo systemctl enable hostapd.service
+
+Install packages:
+hostapd
+dnsmasq
+lighttpd
+lighttpd-mod-webdav
+lighttpd-mod-openssl (for HTTPS)
+php-cgi
+sqlite
+php7.0-sqlite3
+zip
+exfat-fuse
+exfat-utils
+?usbmount
+translate-shell
+avahi-utils
+cec-utils
+
+yt-dlb 
+sudo wget https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp -O /usr/local/bin/yt-dlp
+sudo chmod a+rx /usr/local/bin/yt-dlp
+
+### To fix avahi so it also resolves www.xxx.local
+
+
+#Below for Thumbnails
+imagemagick
+php-imagick
+php-gd
+ffmpeg
+ghostscript
+
+open policy for PDF in etc/ImageMagick-6/policy.xml - comment out the following line:
+<!--  <policy domain="coder" rights="none" pattern="PDF" /> -->
+
+#DLNA
+minidlna
+
+Install h5ai at www/_h5ai
+edit _h5ai/private/conf/options.json
+
+#kiosk
+vlc
+Change files in /usr/share/vlc/lua/http/images
+Get js off of web and put them locally
+
+### For Bookworm
+openresolv 
+
+
+Locale 
+https://unix.stackexchange.com/questions/269159/problem-of-cant-set-locale-make-sure-lc-and-lang-are-correct 	
+dpkg-reconfigure locales as root, 
+	select the locales you want in the list (with your settings, 
+	you need en_GB and en_US.UTF-8 — I recommend selecting en_US and en_GB.UT
+
+fix php files
+dl_statistics_func.php - line 69
+
+uncomment php.ini cgi.fix_pathinfo=1:
+
+Symlinks to /home/pi/conf files
+
+/etc/dnsmasq.conf
+/etc/hosts
+/etc/hostname
+/etc/lighttpd/lighttpd.conf
+/etc/hostapd/hostapd.conf
+/etc/avahi/avahi-daemon.conf
+/etc/avahi/hosts
+
+Install avahi service file micropi.service ->/etc/avahi/services
+
+sudo crontab -e
+* * * * * /usr/local/bin/semaphore.sh >/dev/null 2>&1
+
+6
+www has to be owned by www-data
+Databases and directory db need to be owned by www-data
+
+sudo fixperms.sh
+
+pi has to be member of www-data group  
+
+sudo usermod -a -G www-data pi
+
+Conf files need to have 666 permissions for modctlchg.php( with above directive, maybe not)
+
+########################
+Add 
+
+www-data ALL = NOPASSWD: /sbin/iw
+www-data ALL=(ALL) NOPASSWD: /sbin/iw, /sbin/iwconfig, /usr/bin/mount, /usr/bin/umount
+
+to /etc/sudoers
+
+#########
+/etc/sysctl.conf Add: "" in a blank line by itself. 
+
+# for minidlna
+fs.inotify.max_user_watches=65536
+
+# To shut off ipv6
+net.ipv6.conf.all.disable_ipv6 = 1
+net.ipv6.conf.default.disable_ipv6 = 1
+net.ipv6.conf.lo.disable_ipv6 = 1
+#########################################
+
+Add to /etc/rc.local
+/bin/bash /usr/local/bin/hostapdstart
+
+#Can we remoe this?
+#/etc/rc4.d/S01hostapd -> ../init.d/hostapd
+
+
+/bin/bash /usr/local/bin/setpwr.sh
+/bin/bash /usr/local/bin/bootstvid.sh
+##########################################################
+
+remove S01dhcpcd from /etc/rc3.d
+
+#ghub pw 4type Hubman
+
+# for yt-dl
+chown www-data /var/www
+###########################################################
+In Bookworm, all logging is journald
+It can log only to ram by eliminating /var/log/journal and setting /etc/systemd/journald.conf Storage to "auto" # unless troubleshooting, this is what we want for MicroPi
+
+
+
+
+

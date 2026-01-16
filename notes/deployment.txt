@@ -1,0 +1,41 @@
+Steps for deployment
+
+1. ENV version variable 
+2. Set owner of conf to www-data:www-data
+3. sudo deploy.sh
+	a. rmlang all languages
+ 	b. Clean Logs
+		/var/log
+		sudo journalctl --vacuum-size=2M
+ 	c. Clean www/db
+	d. minidlna /var/cache/minidlna
+ 	e. clear h5ai cache(s)
+ 	f. rm ~/exppart.txt
+	g. cleanup Kiosk
+		i. rm qr*
+		ii. kio.sh
+		iii. videos.txt
+		iv. videosf.txt
+		v. PromoVideos *.txt
+7. Test 4 connections with Android:
+	a. Cap Port - ON
+		i. not connected to wifi
+ 		11. Connected to WiFi
+	b. Cap Port - Off
+		i. not connected to wifi
+ 		11. Connected to WiFi
+8. Update SSL Certificate
+9. Turn on Captive Portal
+10. Shrink partiton
+11. dd if=/dev/zero of=deletethis bs=1K
+12. rm deletethis
+13. Set HI power
+14. cp ~/EN_Content/sab.html ~/www/content/sab.html
+15. fixper.sh
+16. English - MicroPi logo
+17. SSID - MicroPi
+18. hostname - mpi
+19. Volume 80%
+
+
+

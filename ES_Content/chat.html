@@ -1,0 +1,105 @@
+<!DOCTYPE HTML>
+<html>
+	<head>
+		<title>Chat</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<!--[if lte IE 8]><script src="assets/js/ie/html5shiv.js"></script><![endif]-->
+		<link rel="icon" href="favicon.ico">
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<!--[if lte IE 8]><link rel="stylesheet" href="assets/css/ie8.css" /><![endif]-->
+     
+	<link rel="stylesheet" href="css/bootstrap.css">
+	<link rel="stylesheet" href="css/bootstrap-theme.css">
+	<link rel="stylesheet" href="css/font.css">
+	<link rel="stylesheet" href="css/structure.css">
+
+
+	</head>
+	<body class="homepage">
+		<div id="page-wrapper">
+
+			<!-- Header -->
+				<div id="header-wrapper">
+					<header id="header" class="container">
+
+						<!-- Logo -->
+							<div id="logo">
+								<h1><a href="/content/"><img src="/content/images/logo.png" width="273" height="80" alt="MicroPi"></a></h1>
+							</div>
+
+						<!-- Nav -->
+							<nav id="nav">
+								<ul>
+									<li class="current"><a href="/">Inicio</a></li>
+									<li>
+										<a href="#">Archivos</a>
+										<ul>
+											<li><a href="video.html">Video</a></li>
+											<li><a href="audio.html">Audio</a></li>
+											<li><a href="text.html">Libros</a></li>
+                                            						<li><a href="images.html">Imagenes</a></li>  
+   											<li><a href="software.html">Aplicaciones</a></li>
+											<li><a href="/forms/ES_form.php">Contacto</a></li>
+										</ul>
+									</li>
+									<li><a href="about.php">Acerca de</a></li>
+								</ul>
+							</nav>
+
+					</header>
+				</div>
+
+
+<!-- <div class="container"> -->
+
+	<div class="lb-content">
+		<section id="content">
+	<!-- visitor counter --> 
+			<div id="welcome">
+				<div class="container">
+					<h2>Chatbox</h2>
+				  <p>Tu nombre de Chat &quot;Anonymous&quot; se utiliza por defecto a menos que elijas tu propio nombre.</p>
+				</div>
+			</div>
+			<div class="container">  
+
+
+				<div  class="7u 12u(small)"> 
+					<div id="chat" class="card last">
+						<div id="shoutbox" class="shoutbox_content" style="overflow:scroll; height:350px; border:1px solid #003366;"></div>
+						<form method="POST" name="psowrte" id="sb_form" >
+							<div id="shoutbox-input">
+								<input class="nickname" type="text" 	name="name" 	placeholder="Alias" value="Anonymous">
+								<input class="message" 	type="text" 	name="data" 	placeholder="Mensaje...">
+								<button class="btn-default" type="submit" 	name="submit">enviar</button>
+							</div>
+							<div id="shoutbox-options">    <!-- currently display none in Structure.css  -->
+								<h3>Color del texto:</h3>
+								<label for="def" 	class="bg-black">	<input name="color" type="radio" value="def" 	id="def" checked>Defecto</label>
+								<label for="blue" 	class="bg-blue">	<input name="color" type="radio" value="blue" 	id="blue"		>Azul</label>
+								<label for="green" 	class="bg-green">	<input name="color" type="radio" value="green" 	id="green"		>Verde</label>
+								<label for="orange" class="bg-orange">	<input name="color" type="radio" value="orange" id="orange"		>Anaranjado</label>
+								<label for="red" 	class="bg-red">		<input name="color" type="radio" value="red" 	id="red"		>Rojo</label>
+							</div>
+						</form>
+					</div>
+				</div> <!-- 7u 12u  -->
+			</div>   <!-- class container -->
+		</section>
+
+	<footer id="footer">
+	<div class="container">
+			<p class="to-top"><a href="#header">inicio de pagina</a></p>
+			<p>El Software Proyecto EnTuIdioma está licenciado bajo GPLv2, ver http://www.gnu.org/licenses/gpl-2.0.html para detalles de la licencia.</p>
+			<small>Todo el contenido EnTuIdioma no autorizado de otra manera se distribuye bajo una licencia Creative Commons NC-BY. Para obtener más información, visite http://BibleBox.org</small>
+	</div>
+	</footer>
+
+	<script src="assets/js/jquery.min.js"></script>
+	<script src="assets/js/mainc.js"></script>
+	<script src="assets/js/files-top.js"></script>
+	<script src="assets/js/vc_tally.js"></script>
+	<script src="assets/js/bootstrap.min.js"></script>
+</body>
+</html>

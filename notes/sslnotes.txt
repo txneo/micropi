@@ -1,0 +1,14 @@
+# How to build certs for lighttpd 
+
+cat cert.pem privkey.pem >combcert.pem
+
+/etc/letsencrypt/keys/0000_key-certbot.pem
+
+/home/peter_wulfing/letsencrypt/keys/0000_key-certbot.pem
+/home/peter_wulfing/letsencrypt/live/micropi.info/cert.pem
+
+
+
+
+
+sudo certbot renew --dry-run

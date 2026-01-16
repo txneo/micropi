@@ -1,0 +1,7 @@
+setenv.add-environment = ( 
+	"VER" => "RPZWBB20251031.0", 
+	"LNG" => "EN", 
+	"PYTHONPATH" => "/home/pi/www/cgi-bin:/home/pi/www/cgi-bin", 
+	"SHOUTBOX_GEN_HTMLFILE" => "/home/pi/www/chat_content.html" , 
+	"SHOUTBOX_CHATFILE" => "/home/pi/www/data.pso"
+ ) 

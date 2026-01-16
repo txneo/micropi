@@ -1,0 +1,30 @@
+#content #shoutbox{
+  font-size: .8em;
+   margin: -10px 0 -10px 0;
+   padding: 0 0 0 0;
+}
+
+#content #shoutbox .message {
+  font-size: .8em;
+   margin: 0 0 0 0;
+   padding: 10px 0 0 0;
+   line-height: 1.5;
+}
+#content #shoutbox .message date {
+  color: #949494;
+}
+#content #shoutbox .message name {
+  font-weight: 700;
+}
+#content #chat #shoutbox {
+  height: 350px;
+  margin: 0 0 .5em;
+}
+#content #chat #shoutbox .message {
+  margin: 0 0 0 0;
+
+}
+#content #chat #shoutbox-options {
+  display: block; 
+}
+

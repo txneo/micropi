@@ -1,0 +1,10 @@
+setenv.add-environment += ( 
+	"LANGTILE" => "Y",
+	"VIDTILE" => "Y",
+	"AUDTILE" => "Y",
+	"TXTTILE" => "Y",
+	"IMGTILE" => "Y",
+	"APPTILE" => "Y",
+	"CONTILE" => "Y",
+	"SYNTILE" => "Y"
+)

@@ -1,0 +1,13 @@
+@font-face {
+  font-family: 'GearedSlab';
+  src: url("/content/assets/fonts/gearedslab-webfont.eot");
+  src: url("/content/assets/fonts/gearedslab-webfont.svg");
+  src: url("/content/assets/fonts/gearedslab-webfont.ttf");
+  src: url("/content/assets/fonts/gearedslab-webfont.woff");
+}
+
+@font-face {
+  font-family: 'Open Sans';
+  src: url("/content/assets/fonts/OpenSans.woff2");
+  src: url("/content/assets/fonts/OpenSans.woff");
+}

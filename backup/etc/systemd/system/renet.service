@@ -1,0 +1,10 @@
+[Unit]
+Description=Restart Network serice after boot
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/bin/sleep/90 && /bin/systemctl restart networking
+
+[Install]
+WantedBy=default.target

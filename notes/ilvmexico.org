@@ -1,0 +1,9 @@
+https://ilvmexico.org/literacyDisplay.php?iso_num_index=677
+
+grep "<div" html | sed -e 's| href="literacy_data|\n\\literacy_data|g'| sed  -e 's|.pdf".*$|.pdf|g'
+
+grep "<div" html | sed -e 's| href="literacy_data|\n\\literacy_data|g'| sed  -e 's|.pdf".*$|.pdf|g' |grep "literacy" |uniq >list of links to pdfs on the page.
+
+grep "<div" [INPUT_FILEFROM WGET] | sed -e 's| href="literacy_data|\n\\literacy_data|g'| sed  -e 's|.pdf".*$|.pdf|g' |grep "literacy" |uniq >out3
+
+

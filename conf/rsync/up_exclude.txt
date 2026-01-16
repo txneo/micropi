@@ -1,0 +1,8 @@
+www/Shared/*
+www/data/*
+www/scriptureearth.org
+www/db/*.csv
+www/db/*.txt
+www/5fish/grn-media/pics/*
+
+

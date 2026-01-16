@@ -1,0 +1,11 @@
+[Unit]
+Description=Start a playlist
+
+[Service]
+Type=oneshot
+ExecStart="/home/pi/Kiosk/kio.sh"
+
+[Install]
+WantedBy=multi-user.target
+
+
